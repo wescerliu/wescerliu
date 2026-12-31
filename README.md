@@ -9,11 +9,11 @@
 ### Flagship Vertical Solutions · 旗舰级行业方案与业务布局
 
 - **High-Trust Embedded Software Verification Solution · 高可信嵌入式软件智能验证方案** *(Flagship Showcase)*
-  - **EN**: Automated end-to-end verification for safety-critical C/C++ firmware, RTOS kernels, and protocol stacks. Public track record: 🏆 **[Embedded Open-Source Bug Discoveries](https://github.com/wescerliu/embedded-oss-bug-discoveries)** — **67 independent real-world defects** automatically discovered across **12 flagship open-source embedded projects (upstream mainline)** (Zephyr, Apache NuttX, Eclipse ThreadX, RIOT-OS, FreeRTOS-Plus-TCP, Mbed TLS, TinyUSB, LVGL, CANopenNode, littlefs, Eclipse Paho, Contiki-NG) within **3 days**, backed by public upstream PRs & issues.
-  - **中文**：面向高可信 C/C++ 固件、主流 RTOS 内核与工业协议栈的全链路自动化软件验证方案。公开实证见 🏆 **[嵌入式开源软件真实缺陷发现荣誉墙](https://github.com/wescerliu/embedded-oss-bug-discoveries/blob/main/README.zh-CN.md)**——**3 天内**在 **12 个顶级开源嵌入式项目最新主分支**中自动检出 **67 个独立真实缺陷**，全部直链上游公开 PR / Issue。
+  - **EN**: Automated defect discovery, deterministic verification, and **surgical minimal fix synthesis** for safety-critical C/C++ firmware, RTOS kernels, and protocol stacks — forming the essential foundation of our **Co-TDD** paradigm. Public track record: 🏆 **[Embedded Open-Source Bug Discoveries](https://github.com/wescerliu/embedded-oss-bug-discoveries)** — **67 independent real-world defects** automatically discovered and paired with precision minimal fixes across **12 flagship open-source embedded projects (upstream mainline)** (Zephyr, Apache NuttX, Eclipse ThreadX, RIOT-OS, FreeRTOS-Plus-TCP, Mbed TLS, TinyUSB, LVGL, CANopenNode, littlefs, Eclipse Paho, Contiki-NG) within **3 days**, backed by public upstream PRs & issues.
+  - **中文**：面向高可信 C/C++ 固件、主流 RTOS 内核与工业协议栈，实现**自动发现缺陷、确定性实证复现与精确最小修复闭环**——作为 **Co-TDD 研发范式**的必要基座。公开实证见 🏆 **[嵌入式开源软件真实缺陷发现荣誉墙](https://github.com/wescerliu/embedded-oss-bug-discoveries/blob/main/README.zh-CN.md)**——**3 天内**在 **12 个顶级开源嵌入式项目最新主分支**中自动发现并提交精确最小修复 **67 个独立真实缺陷**，全部直链上游公开 PR / Issue。
 - **AI-Native Engineering R&D & Verification Closed Loop · 复杂工程智能化研测一体闭环**
-  - **EN**: Full-lifecycle intelligent R&D and verification loop spanning requirements, architecture, implementation, and automated evidence closure for high-complexity engineering systems.
-  - **中文**：面向高复杂、高可信工程系统，贯通需求分析、架构设计、代码实现与自动验证证据归零的全生命周期智能化研测一体闭环。
+  - **EN**: Built on the automated discover-verify-minimal-fix foundation, closing the full-lifecycle **Co-TDD** engineering loop across requirements, architecture, implementation, and auditable verification evidence.
+  - **中文**：以「自动发现 + 精确最小修复 + 回归验证」为必要基座，面向高复杂、高可信工程系统打造贯通需求分析、架构设计、代码实现与证据归零的全生命周期 **Co-TDD** 智能化研测一体闭环。
 - **Enterprise Ontology, Knowledge Graph & Business Operations Integration · 企业本体、知识图谱构建与经营管理业务一体化**
   - **EN**: Unifying domain ontology modeling, multi-source enterprise knowledge graph construction, and core business & operations management — turning static enterprise knowledge into executable, reason-ready operational workflows.
   - **中文**：将领域本体建模、多源知识图谱构建与企业核心经营管理及业务流程深度一体化，把静态文档转化为可推理、可执行、可闭环的活态企业知识与决策底座。
