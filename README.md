@@ -1,4 +1,4 @@
-# Hi, I'm Wescer Liu 👋
+# Hi, I'm Dianru Liu 👋
 
 **Enterprise On-Premise / Air-Gapped Agent Platform** — Building a private, auditable multi-agent platform for mission-critical engineering and industrial organizations, featuring multi-agent orchestration, private knowledge governance, and deterministic tool execution in isolated environments.
 
